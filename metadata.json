@@ -1,0 +1,7 @@
+{
+  "name": "Suivi Heures SAV",
+  "description": "Application PWA pour le suivi précis des heures de travail des techniciens SAV, incluant trajets et heures supplémentaires.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
